@@ -1,0 +1,1 @@
+var o=[`#1d4ed8`,`#15803d`,`#c2410c`,`#7e22ce`,`#be123c`,`#0e7490`,`#b45309`,`#4d7c0f`];var a=`#667085`;function c(r){let n=[...new Set(r.map(e=>e.department).filter(Boolean))].sort((e,t)=>e.localeCompare(t));return new Map(n.map((e,t)=>[e,o[t%o.length]]))}export{c as n,a as t};
